@@ -152,7 +152,7 @@ timeline
 
 <div align="center">
 
-<em><!--START_DADJOKE-->What did the ocean say to the shore? Nothing, it just waved.<!--END_DADJOKE--></em>
+<em><!--START_DADJOKE-->Why did the chicken get a penalty? For fowl play.<!--END_DADJOKE--></em>
 
 <sub>↑ a fresh one served daily by a GitHub Action 🤖, sorry in advance</sub>
 
