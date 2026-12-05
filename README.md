@@ -152,7 +152,7 @@ timeline
 
 <div align="center">
 
-<em><!--START_DADJOKE-->My wife is on a tropical fruit diet, the house is full of stuff. It is enough to make a mango crazy.<!--END_DADJOKE--></em>
+<em><!--START_DADJOKE-->What do you call a gorilla wearing headphones? Anything you'd like, it can't hear you.<!--END_DADJOKE--></em>
 
 <sub>↑ a fresh one served daily by a GitHub Action 🤖, sorry in advance</sub>
 
