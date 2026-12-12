@@ -154,7 +154,7 @@ timeline
 
 <div align="center">
 
-<em><!--START_DADJOKE-->Why was it called the dark ages? Because of all the knights.<!--END_DADJOKE--></em>
+<em><!--START_DADJOKE-->How does Darth Vader like his toast? On the dark side.<!--END_DADJOKE--></em>
 
 <sub>↑ a fresh one served daily by a GitHub Action 🤖, sorry in advance</sub>
 
