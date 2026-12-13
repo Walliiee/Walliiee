@@ -154,7 +154,7 @@ timeline
 
 <div align="center">
 
-<em><!--START_DADJOKE-->How does Darth Vader like his toast? On the dark side.<!--END_DADJOKE--></em>
+<em><!--START_DADJOKE-->Why did the barber win the race? He took a short cut.<!--END_DADJOKE--></em>
 
 <sub>↑ a fresh one served daily by a GitHub Action 🤖, sorry in advance</sub>
 
