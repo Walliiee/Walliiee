@@ -154,7 +154,7 @@ timeline
 
 <div align="center">
 
-<em><!--START_DADJOKE-->What do you get when you cross a pig and a pineapple? A porky pine<!--END_DADJOKE--></em>
+<em><!--START_DADJOKE-->My boss told me that he was going to fire the person with the worst posture. I have a hunch, it might be me.<!--END_DADJOKE--></em>
 
 <sub>↑ a fresh one served daily by a GitHub Action 🤖, sorry in advance</sub>
 
