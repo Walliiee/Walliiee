@@ -154,7 +154,7 @@ timeline
 
 <div align="center">
 
-<em><!--START_DADJOKE-->I used to be addicted to the hokey pokey, but I turned myself around.<!--END_DADJOKE--></em>
+<em><!--START_DADJOKE-->What did the Dorito farmer say to the other Dorito farmer? Cool Ranch!<!--END_DADJOKE--></em>
 
 <sub>↑ a fresh one served daily by a GitHub Action 🤖, sorry in advance</sub>
 
