@@ -154,7 +154,8 @@ timeline
 
 <div align="center">
 
-<em><!--START_DADJOKE-->I tried to milk a cow today, but was unsuccessful. Udder failure.<!--END_DADJOKE--></em>
+<em><!--START_DADJOKE-->Where do cats write notes?
+Scratch Paper!<!--END_DADJOKE--></em>
 
 <sub>↑ a fresh one served daily by a GitHub Action 🤖, sorry in advance</sub>
 
