@@ -154,7 +154,7 @@ timeline
 
 <div align="center">
 
-<em><!--START_DADJOKE-->Recent survey revealed 6 out of 7 dwarf's aren't happy.<!--END_DADJOKE--></em>
+<em><!--START_DADJOKE-->It was raining cats and dogs the other day. I almost stepped in a poodle.<!--END_DADJOKE--></em>
 
 <sub>↑ a fresh one served daily by a GitHub Action 🤖, sorry in advance</sub>
 
