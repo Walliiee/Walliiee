@@ -154,7 +154,7 @@ timeline
 
 <div align="center">
 
-<em><!--START_DADJOKE-->A man is washing the car with his son. The son asks...... "Dad, can’t you just use a sponge?"<!--END_DADJOKE--></em>
+<em><!--START_DADJOKE-->How do you tell the difference between a crocodile and an alligator? You will see one later and one in a while.<!--END_DADJOKE--></em>
 
 <sub>↑ a fresh one served daily by a GitHub Action 🤖, sorry in advance</sub>
 
